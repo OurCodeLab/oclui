@@ -1,0 +1,30 @@
+.oclui-chip {
+  display: inline-flex;
+  align-items: center;
+  background: #232946;
+  color: #7fdbff;
+  border-radius: 16px;
+  padding: 0.3em 1em;
+  font-size: 0.95em;
+  font-weight: 500;
+  margin: 0.2em;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+  animation: oclui-fade-in 0.4s;
+}
+.oclui-chip-remove {
+  background: none;
+  border: none;
+  color: #ff7675;
+  font-size: 1.1em;
+  margin-left: 0.5em;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.oclui-chip-remove:hover {
+  color: #d63031;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}

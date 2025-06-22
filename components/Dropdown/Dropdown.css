@@ -1,0 +1,14 @@
+.oclui-dropdown {
+  background: #181c24;
+  color: #7fdbff;
+  border: 1.5px solid #0074d9;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: border 0.2s;
+}
+.oclui-dropdown:focus {
+  border-color: #ffb86c;
+  outline: none;
+}

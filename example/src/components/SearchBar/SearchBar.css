@@ -1,0 +1,19 @@
+.oclui-search-bar {
+  background: #232946;
+  color: #7fdbff;
+  border: 1.5px solid #0074d9;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: border 0.2s;
+  animation: oclui-fade-in 0.4s;
+}
+.oclui-search-bar:focus {
+  border-color: #ffb86c;
+  outline: none;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}

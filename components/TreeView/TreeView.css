@@ -1,0 +1,24 @@
+.oclui-tree-view {
+  background: #232946;
+  color: #7fdbff;
+  border-radius: 8px;
+  padding: 1em;
+  font-family: 'Inter', sans-serif;
+  list-style: none;
+  margin: 0;
+  animation: oclui-fade-in 0.5s;
+}
+.oclui-tree-view li {
+  padding: 0.4em 0.8em;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+.oclui-tree-view li:hover {
+  background: #7fdbff;
+  color: #181c24;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}

@@ -1,0 +1,13 @@
+.oclui-skeleton-loader {
+  display: inline-block;
+  background: #b2bec3;
+  border-radius: 4px;
+  animation: oclui-skeleton-pulse 1.5s infinite;
+  min-width: 40px;
+  min-height: 16px;
+}
+@keyframes oclui-skeleton-pulse {
+  0% { opacity: 0.7; }
+  50% { opacity: 0.4; }
+  100% { opacity: 0.7; }
+}

@@ -1,0 +1,17 @@
+.oclui-badge {
+  display: inline-block;
+  padding: 0.3em 0.8em;
+  border-radius: 12px;
+  font-size: 0.95em;
+  font-weight: 600;
+  background: #232946;
+  color: #7fdbff;
+  margin: 0 0.2em;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.oclui-badge-default { background: #232946; color: #7fdbff; }
+.oclui-badge-primary { background: #0074d9; color: #fff; }
+.oclui-badge-success { background: #00b894; color: #fff; }
+.oclui-badge-warning { background: #ffb86c; color: #181c24; }
+.oclui-badge-danger { background: #ff7675; color: #fff; }

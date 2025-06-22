@@ -1,0 +1,32 @@
+.oclui-popover-wrapper {
+  position: relative;
+  display: inline-block;
+}
+.oclui-popover {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #232946;
+  color: #7fdbff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+  padding: 0.7em 1.2em;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  z-index: 1200;
+  min-width: 180px;
+  animation: oclui-popover-fade-in 0.3s;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.oclui-popover-wrapper:hover .oclui-popover,
+.oclui-popover-wrapper:focus-within .oclui-popover {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+@keyframes oclui-popover-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}

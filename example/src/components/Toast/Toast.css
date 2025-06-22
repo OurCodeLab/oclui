@@ -1,0 +1,34 @@
+.oclui-toast {
+  background: #232946;
+  color: #7fdbff;
+  border-radius: 8px;
+  padding: 1em 1.5em;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  margin: 1em 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  animation: oclui-fade-in 0.5s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.oclui-toast.oclui-toast-success { background: #00b894; color: #fff; }
+.oclui-toast.oclui-toast-info { background: #7fdbff; color: #181c24; }
+.oclui-toast.oclui-toast-warning { background: #ffb86c; color: #181c24; }
+.oclui-toast.oclui-toast-error { background: #d63031; color: #fff; }
+.oclui-toast button {
+  background: none;
+  border: none;
+  color: #d63031;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin-left: 1em;
+  transition: color 0.2s;
+}
+.oclui-toast button:hover {
+  color: #ff7675;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}

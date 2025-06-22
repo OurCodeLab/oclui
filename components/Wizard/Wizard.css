@@ -1,0 +1,39 @@
+.oclui-wizard {
+  background: #232946;
+  color: #f5f6fa;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+  padding: 2em 2.5em;
+  margin: 1em 0;
+  font-family: 'Inter', sans-serif;
+  animation: oclui-fade-in 0.5s;
+}
+.oclui-wizard-steps {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 1.5em;
+}
+.oclui-wizard-step {
+  background: #232946;
+  color: #7fdbff;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5em 1.2em;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.oclui-wizard-step.active, .oclui-wizard-step:hover {
+  background: #7fdbff;
+  color: #181c24;
+  transform: scale(1.08);
+}
+.oclui-wizard-content {
+  background: #181c24;
+  border-radius: 8px;
+  padding: 1em;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}

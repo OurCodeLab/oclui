@@ -1,0 +1,40 @@
+.oclui-carousel {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  background: #232946;
+  border-radius: 8px;
+  padding: 1em;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-family: 'Inter', sans-serif;
+  animation: oclui-fade-in 0.5s;
+}
+.oclui-carousel-image {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 1px 8px rgba(127,219,255,0.10);
+  transition: box-shadow 0.2s;
+}
+.oclui-carousel-image:hover {
+  box-shadow: 0 4px 24px rgba(127,219,255,0.18);
+}
+.oclui-carousel button {
+  background: #7fdbff;
+  color: #181c24;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.oclui-carousel button:hover {
+  background: #ffb86c;
+}
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}

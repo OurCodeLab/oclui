@@ -1,0 +1,28 @@
+.oclui-tabs {
+  font-family: 'Inter', sans-serif;
+  color: #f5f6fa;
+}
+.oclui-tab-list {
+  display: flex;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+.oclui-tab {
+  background: #232946;
+  color: #7fdbff;
+  border: none;
+  border-radius: 6px 6px 0 0;
+  padding: 0.5em 1.2em;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.oclui-tab.active, .oclui-tab:hover {
+  background: #0074d9;
+  color: #fff;
+}
+.oclui-tab-content {
+  background: #181c24;
+  border-radius: 0 0 6px 6px;
+  padding: 1em;
+}

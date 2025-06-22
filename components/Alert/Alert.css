@@ -1,0 +1,19 @@
+.oclui-alert {
+  background: #ff7675;
+  color: #fff;
+  border-radius: 6px;
+  padding: 1em 1.5em;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  margin: 1em 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  animation: oclui-fade-in 0.5s;
+}
+.oclui-alert.oclui-alert-success { background: #00b894; }
+.oclui-alert.oclui-alert-info { background: #7fdbff; color: #181c24; }
+.oclui-alert.oclui-alert-warning { background: #ffb86c; color: #181c24; }
+.oclui-alert.oclui-alert-error { background: #d63031; }
+@keyframes oclui-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
