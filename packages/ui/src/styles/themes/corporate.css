@@ -1,0 +1,94 @@
+/*
+ * OCLUI Corporate Theme
+ * 
+ * A professional theme with blue accents, perfect for business applications.
+ * Features a refined color palette suitable for enterprise environments.
+ * 
+ * Usage:
+ * import '@oclui/react/themes/corporate.css'
+ */
+
+:root.theme-corporate,
+.theme-corporate {
+  /* Light mode - Professional blue-based palette */
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  
+  --primary: 211 100% 40%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 210 20% 93%;
+  --secondary-foreground: 222 47% 11%;
+  
+  --muted: 210 20% 93%;
+  --muted-foreground: 215 16% 47%;
+  
+  --accent: 211 100% 95%;
+  --accent-foreground: 211 100% 35%;
+  
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  
+  --success: 142 71% 45%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 38 92% 50%;
+  --warning-foreground: 0 0% 0%;
+  
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 100%;
+  
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 211 100% 40%;
+  
+  --radius: 0.375rem;
+}
+
+.dark.theme-corporate,
+.theme-corporate .dark,
+.theme-corporate.dark {
+  /* Dark mode - Deep blue-based palette */
+  --background: 222 47% 8%;
+  --foreground: 210 40% 98%;
+  
+  --card: 222 47% 11%;
+  --card-foreground: 210 40% 98%;
+  
+  --popover: 222 47% 11%;
+  --popover-foreground: 210 40% 98%;
+  
+  --primary: 211 100% 50%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 217 33% 17%;
+  --secondary-foreground: 210 40% 98%;
+  
+  --muted: 217 33% 17%;
+  --muted-foreground: 215 20% 65%;
+  
+  --accent: 211 100% 20%;
+  --accent-foreground: 211 100% 70%;
+  
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 210 40% 98%;
+  
+  --success: 142 71% 35%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 38 92% 40%;
+  --warning-foreground: 0 0% 100%;
+  
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 100%;
+  
+  --border: 217 33% 20%;
+  --input: 217 33% 20%;
+  --ring: 211 100% 50%;
+}

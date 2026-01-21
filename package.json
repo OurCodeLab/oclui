@@ -1,0 +1,27 @@
+{
+  "name": "oclui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OCLUI - OurCodeLab's UI component Library for React with Tailwind CSS theming",
+  "author": {
+    "name": "Aamuel Chua",
+    "email": "aamuelchua@ourcodelabb.com",
+    "url": "https://www.ourcodelab.com"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "storybook": "pnpm --filter @oclui/docs storybook",
+    "build-storybook": "pnpm --filter @oclui/docs build-storybook"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
