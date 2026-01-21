@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Spinner } from '@oclui/react'
+import { Spinner } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Spinner> = {
   title: 'Components/Spinner',

@@ -1,30 +1,26 @@
 import React from 'react'
-import type { Meta, StoryObj } from '@storybook/react'
-import { Progress } from '@oclui/react'
+import { Progress } from '@ourcodelab/oclui'
 
-const meta: Meta<typeof Progress> = {
+export default {
   title: 'Components/Progress',
   component: Progress,
   tags: ['autodocs'],
 }
 
-export default meta
-type Story = StoryObj<typeof Progress>
-
-export const Default: Story = {
+export const Default = {
   args: {
     value: 60,
   },
-}
+} 
 
-export const WithLabel: Story = {
+export const WithLabel = {
   args: {
     value: 75,
     showLabel: true,
   },
-}
+} 
 
-export const Sizes: Story = {
+export const Sizes = {
   render: () => (
     <div className="flex flex-col gap-4 w-full max-w-md">
       <Progress value={60} size="sm" />
@@ -33,9 +29,9 @@ export const Sizes: Story = {
       <Progress value={60} size="xl" />
     </div>
   ),
-}
+} 
 
-export const Variants: Story = {
+export const Variants = {
   render: () => (
     <div className="flex flex-col gap-4 w-full max-w-md">
       <Progress value={60} variant="default" />
@@ -45,19 +41,19 @@ export const Variants: Story = {
       <Progress value={60} variant="info" />
     </div>
   ),
-}
+} 
 
-export const Striped: Story = {
+export const Striped = {
   args: {
     value: 60,
     striped: true,
   },
-}
+} 
 
-export const Animated: Story = {
+export const Animated = {
   args: {
     value: 60,
     striped: true,
     animated: true,
   },
-}
+} 

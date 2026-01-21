@@ -58,7 +58,7 @@ function App() {
 ### 4. Use components
 
 ```tsx
-import { Button, Card, CardHeader, CardTitle, CardContent } from '@oclui/react'
+import { Button, Card, CardHeader, CardTitle, CardContent } from '@ourcodelab/oclui'
 
 function MyComponent() {
   return (
@@ -87,7 +87,7 @@ OCLUI comes with three beautiful themes, each supporting light and dark mode:
 Use the `useTheme` hook to switch themes:
 
 ```tsx
-import { useTheme } from '@oclui/react'
+import { useTheme } from '@ourcodelab/oclui'
 
 function ThemeSwitcher() {
   const { theme, setTheme, colorMode, setColorMode, resolvedColorMode } = useTheme()
@@ -196,6 +196,25 @@ OCLUI includes 45+ components across multiple categories:
 ## TypeScript Support
 
 OCLUI is written in TypeScript and includes full type definitions. All components have proper TypeScript interfaces for props.
+
+## Open Source
+
+We welcome the community to use, review and contribute to this project. This repository is open-source under the **MIT** license.
+
+What is public
+- The packaged library (built `dist/` files), documentation, examples, and Storybook docs are included in this repo and published to npm under `@ourcodelab/oclui`.
+- Some internal or experimental components may not be exported or published. For example, the publish configuration may exclude components like **Charts** and **Icons**; see `packages/ui/publish-config.json` for the current public export list.
+
+Reporting security issues
+- Do NOT create a public GitHub issue for security-sensitive vulnerabilities. If you discover a security issue, please report it privately to: **developers@ourcodelab.com**. We will acknowledge within 48 hours and work with you on a fix.
+
+Contributing
+- We welcome pull requests. Please fork the repo, create a feature branch, add tests and storybook examples for new components, and open a PR describing your changes. The CI will run tests and Storybook builds.
+- See `CONTRIBUTING.md` for more details (tests, linting, release flow).
+
+Support & Contact
+- For general support or questions: [support@ourcodelab.com](mailto:support@ourcodelab.com)
+- For security: **developers@ourcodelab.com**
 
 ## License
 

@@ -1,6 +1,7 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { BottomNavbar, SignalIcon, BatteryIcon, BoxIcon } from '@oclui/react'
+import { BottomNavbar } from '@ourcodelab/oclui'
+import { HiSignal as SignalIcon, HiCube as BoxIcon } from 'react-icons/hi' 
 
 const meta: Meta<typeof BottomNavbar> = {
   title: 'Navigation/BottomNavbar',
@@ -70,9 +71,9 @@ const PhoneContainer = ({ children }: { children: React.ReactNode }) => (
     <div className="h-11 bg-background flex items-center justify-between px-6 text-sm">
       <span>9:41</span>
       <div className="flex items-center gap-1">
-        <SignalIcon className="w-4 h-4" />
-        <SignalIcon className="w-4 h-4" />
-        <BatteryIcon className="w-4 h-4" />
+        <BoxIcon className="w-4 h-4" />
+        <BoxIcon className="w-4 h-4" />
+        <BoxIcon className="w-4 h-4" />
       </div>
     </div>
     {/* Content */}

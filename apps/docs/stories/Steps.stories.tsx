@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Steps } from '@oclui/react'
+import { Steps } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Steps> = {
   title: 'Components/Steps',

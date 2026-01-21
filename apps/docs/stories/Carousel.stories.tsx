@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Carousel } from '@oclui/react'
+import { Carousel } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Carousel> = {
   title: 'Components/Carousel',

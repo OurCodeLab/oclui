@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { FAB } from '@oclui/react'
+import { FAB } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof FAB> = {
   title: 'Components/FAB',

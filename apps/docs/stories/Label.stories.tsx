@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Label } from '@oclui/react'
+import { Label } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Label',

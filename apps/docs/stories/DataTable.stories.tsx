@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { DataTable } from '@oclui/react'
+import { DataTable } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof DataTable> = {
   title: 'Data Display/DataTable',

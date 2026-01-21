@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Tag } from '@oclui/react'
+import { Tag } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Tag',

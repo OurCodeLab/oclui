@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Divider } from '@oclui/react'
+import { Divider } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Utilities/Divider',

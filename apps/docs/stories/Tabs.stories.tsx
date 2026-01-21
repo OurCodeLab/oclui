@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Tabs, TabsList, TabsTrigger, TabsContent } from '@oclui/react'
+import { Tabs, TabsList, TabsTrigger, TabsContent } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Tabs> = {
   title: 'Components/Tabs',

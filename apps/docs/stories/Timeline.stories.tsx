@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Timeline } from '@oclui/react'
+import { Timeline } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Timeline> = {
   title: 'Components/Timeline',

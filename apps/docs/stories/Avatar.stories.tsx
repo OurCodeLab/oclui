@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Avatar, AvatarGroup } from '@oclui/react'
+import { Avatar, AvatarGroup } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Avatar> = {
   title: 'Components/Avatar',

@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { InfiniteScroll } from '@oclui/react'
+import { InfiniteScroll } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Utilities/Infinite Scroll',

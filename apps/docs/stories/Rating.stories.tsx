@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Rating } from '@oclui/react'
+import { Rating } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Rating> = {
   title: 'Components/Rating',

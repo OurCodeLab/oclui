@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { SearchBar } from '@oclui/react'
+import { SearchBar } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/SearchBar',

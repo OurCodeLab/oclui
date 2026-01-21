@@ -1,6 +1,7 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Layout, ChartBarIcon, UsersIcon, BoxIcon, ChartLineIcon, SettingsIcon } from '@oclui/react'
+import { Layout } from '@ourcodelab/oclui'
+import { HiChartBar as ChartBarIcon, HiUserGroup as UsersIcon, HiCube as BoxIcon, HiChartBar as ChartLineIcon, HiCog as SettingsIcon } from 'react-icons/hi' 
 
 const meta: Meta<typeof Layout> = {
   title: 'Layout/Layout',

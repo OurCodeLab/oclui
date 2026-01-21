@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { RadioGroup, Radio, NumberField, Stepper, TreeView } from '@oclui/react'
+import { RadioGroup, Radio, NumberField, Stepper, TreeView } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Forms/Extras',

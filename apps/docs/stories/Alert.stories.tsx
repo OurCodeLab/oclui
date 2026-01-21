@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Alert, AlertTitle, AlertDescription } from '@oclui/react'
+import { Alert, AlertTitle, AlertDescription } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Alert> = {
   title: 'Components/Alert',

@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Skeleton, SkeletonText } from '@oclui/react'
+import { Skeleton, SkeletonText } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Skeleton> = {
   title: 'Components/Skeleton',

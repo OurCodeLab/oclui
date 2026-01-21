@@ -1,13 +1,10 @@
 import React from 'react'
-import type { Meta, StoryObj } from '@storybook/react'
-import { PieChart, BarChart, LineChart, ScatterChart, RadarChart } from '@oclui/react'
+import { PieChart, BarChart, LineChart, ScatterChart, RadarChart } from '@ourcodelab/oclui'
 
-const meta: Meta = {
+export default {
   title: 'Data Display/Charts',
   parameters: { layout: 'padded' },
 }
-
-export default meta
 
 export const Pie: Story = {
   render: () => (

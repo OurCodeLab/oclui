@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { ListGroup } from '@oclui/react'
+import { ListGroup } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/List Group',

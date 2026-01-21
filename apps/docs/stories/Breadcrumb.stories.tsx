@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Breadcrumb } from '@oclui/react'
+import { Breadcrumb } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Breadcrumb> = {
   title: 'Components/Breadcrumb',

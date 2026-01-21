@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Drawer, Button } from '@oclui/react'
+import { Drawer, Button } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Drawer> = {
   title: 'Components/Drawer',

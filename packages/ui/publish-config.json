@@ -11,7 +11,7 @@
     "Calendar": true,
     "Card": true,
     "Carousel": true,
-    "Charts": false,
+    "Charts": true,
     "Checkbox": true,
     "Chip": true,
     "CodeSnippet": true,

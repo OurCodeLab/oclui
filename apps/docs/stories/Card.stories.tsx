@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Button } from '@oclui/react'
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Button } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Card> = {
   title: 'Components/Card',

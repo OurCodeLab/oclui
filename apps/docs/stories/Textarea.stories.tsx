@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Textarea } from '@oclui/react'
+import { Textarea } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Textarea> = {
   title: 'Components/Textarea',

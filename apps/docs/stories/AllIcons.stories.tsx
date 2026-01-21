@@ -1,16 +1,29 @@
 import React from 'react'
-import type { Meta, StoryObj } from '@storybook/react'
-import * as Icons from '@oclui/react'
+import { HiChartBar, HiUserGroup, HiCog, HiHome, HiSearch, HiTrash, HiBell, HiChevronDown, HiChevronLeft, HiChevronRight, HiCheck, HiCalendar, HiCube } from 'react-icons/hi'
 
-const meta: Meta = {
+const Icons = {
+  ChartBarIcon: HiChartBar,
+  UsersIcon: HiUserGroup,
+  SettingsIcon: HiCog,
+  HomeIcon: HiHome,
+  SearchIcon: HiSearch,
+  TrashIcon: HiTrash,
+  BellIcon: HiBell,
+  ChevronDownIcon: HiChevronDown,
+  ChevronLeftIcon: HiChevronLeft,
+  ChevronRightIcon: HiChevronRight,
+  CheckIcon: HiCheck,
+  CalendarIcon: HiCalendar,
+  BoxIcon: HiCube,
+  ChartLineIcon: HiChartBar,
+}
+
+export default {
   title: 'Icons/All Icons',
   parameters: { layout: 'padded' },
 }
 
-export default meta
-type Story = StoryObj
-
-export const All: Story = {
+export const All = {
   render: () => (
     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
       {Object.entries(Icons)

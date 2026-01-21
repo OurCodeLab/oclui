@@ -83,7 +83,7 @@ export function Calendar({ year, month, onSelect, selected = null, compact = fal
       ) : (
         <>
           <div className="grid grid-cols-7 gap-1 text-xs text-muted-foreground mb-2">
-            <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            <div className='text-center'>Sun</div><div className='text-center'>Mon</div><div className='text-center'>Tue</div><div className='text-center'>Wed</div><div className='text-center'>Thu</div><div className='text-center'>Fri</div><div className='text-center'>Sat</div>
           </div>
           <div className="grid grid-cols-7 gap-1">
             {cells.map((c, idx) => (

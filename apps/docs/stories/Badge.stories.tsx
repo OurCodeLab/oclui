@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Badge } from '@oclui/react'
+import { Badge } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Badge> = {
   title: 'Components/Badge',

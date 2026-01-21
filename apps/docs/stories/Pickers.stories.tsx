@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { DatePicker, TimePicker, Calendar } from '@oclui/react'
+import { DatePicker, TimePicker, Calendar } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Pickers/Date & Time',

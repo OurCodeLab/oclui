@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Navbar, NavLink, ResponsiveNavbar, Button, Avatar } from '@oclui/react'
+import { Navbar, NavLink, ResponsiveNavbar, Button, Avatar } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Navbar> = {
   title: 'Navigation/Navbar',

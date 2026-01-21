@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Modal, Button } from '@oclui/react'
+import { Modal, Button } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Modal> = {
   title: 'Components/Modal',

@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { ContextMenu } from '@oclui/react'
+import { ContextMenu } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Context Menu',

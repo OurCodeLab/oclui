@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Dropdown, Button } from '@oclui/react'
+import { Dropdown, Button } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Dropdown> = {
   title: 'Components/Dropdown',

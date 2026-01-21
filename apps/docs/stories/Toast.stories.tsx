@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Toast, ToastProvider, useToast, Button } from '@oclui/react'
+import { Toast, ToastProvider, useToast, Button } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Toast',

@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { PasswordStrengthMeter } from '@oclui/react'
+import { PasswordStrengthMeter } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Password Strength',

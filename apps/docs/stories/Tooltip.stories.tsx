@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Tooltip, Button } from '@oclui/react'
+import { Tooltip, Button } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Tooltip> = {
   title: 'Components/Tooltip',

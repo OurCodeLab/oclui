@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { ImageGallery } from '@oclui/react'
+import { ImageGallery } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Components/Image Gallery',

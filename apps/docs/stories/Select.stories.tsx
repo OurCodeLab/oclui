@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Select } from '@oclui/react'
+import { Select } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Select> = {
   title: 'Components/Select',

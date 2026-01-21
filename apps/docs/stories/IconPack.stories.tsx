@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { SolidHome, SolidBell, SolidHeart, OutlineHome, OutlineBell, OutlineHeart } from '@oclui/react'
+import { SolidHome, SolidBell, SolidHeart, OutlineHome, OutlineBell, OutlineHeart } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Icons/Icon Pack',

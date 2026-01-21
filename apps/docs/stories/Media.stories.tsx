@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { VideoPlayer, AudioPlayer, ImageViewer } from '@oclui/react'
+import { VideoPlayer, AudioPlayer, ImageViewer } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Media/Players',

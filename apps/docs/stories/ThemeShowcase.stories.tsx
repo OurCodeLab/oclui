@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Input } from '@oclui/react'
+import { Input } from '@ourcodelab/oclui'
 
 const meta: Meta = {
   title: 'Theme/Theme Showcase - Simple',

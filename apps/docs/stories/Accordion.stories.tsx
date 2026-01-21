@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@oclui/react'
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Accordion> = {
   title: 'Components/Accordion',

@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Switch } from '@oclui/react'
+import { Switch } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Switch> = {
   title: 'Components/Switch',

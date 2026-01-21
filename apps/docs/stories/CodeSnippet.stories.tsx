@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { CodeSnippet } from '@oclui/react'
+import { CodeSnippet } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof CodeSnippet> = {
   title: 'Components/CodeSnippet',
@@ -51,7 +51,7 @@ export const WithHighlightedLines: Story = {
 
 export const WithoutLineNumbers: Story = {
   args: {
-    code: `npm install @oclui/react`,
+    code: `npm install @ourcodelab/oclui`, 
     showLineNumbers: false,
   },
 }

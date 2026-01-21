@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Pagination } from '@oclui/react'
+import { Pagination } from '@ourcodelab/oclui'
 
 const meta: Meta<typeof Pagination> = {
   title: 'Components/Pagination',

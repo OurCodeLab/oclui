@@ -1,8 +1,7 @@
 import React from 'react'
-import type { Meta, StoryObj } from '@storybook/react'
-import { Header, Button, Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator, BreadcrumbList } from '@oclui/react'
+import { Header, Button, Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator, BreadcrumbList } from '@ourcodelab/oclui'
 
-const meta: Meta<typeof Header> = {
+export default {
   title: 'Layout/Header',
   component: Header,
   parameters: {
@@ -11,10 +10,7 @@ const meta: Meta<typeof Header> = {
   tags: ['autodocs'],
 }
 
-export default meta
-type Story = StoryObj<typeof Header>
-
-export const Default: Story = {
+export const Default = {
   render: () => (
     <Header>
       <Header.Title>Page Title</Header.Title>
@@ -23,9 +19,9 @@ export const Default: Story = {
       </Header.Description>
     </Header>
   ),
-}
+} 
 
-export const WithActions: Story = {
+export const WithActions = {
   render: () => (
     <Header>
       <Header.Title>Dashboard</Header.Title>
@@ -38,9 +34,9 @@ export const WithActions: Story = {
       </Header.Actions>
     </Header>
   ),
-}
+} 
 
-export const WithBreadcrumb: Story = {
+export const WithBreadcrumb = {
   render: () => (
     <Header>
       <Header.Breadcrumb>
@@ -56,9 +52,9 @@ export const WithBreadcrumb: Story = {
       </Header.Description>
     </Header>
   ),
-}
+} 
 
-export const Primary: Story = {
+export const Primary = {
   render: () => (
     <Header variant="primary" size="lg">
       <Header.Title>Welcome Back!</Header.Title>
@@ -70,9 +66,9 @@ export const Primary: Story = {
       </Header.Actions>
     </Header>
   ),
-}
+} 
 
-export const Gradient: Story = {
+export const Gradient = {
   render: () => (
     <Header variant="gradient" size="xl">
       <Header.Title>Beautiful Gradient Header</Header.Title>
@@ -87,9 +83,9 @@ export const Gradient: Story = {
       </Header.Actions>
     </Header>
   ),
-}
+} 
 
-export const Sticky: Story = {
+export const Sticky = {
   render: () => (
     <div>
       <Header sticky blur>
@@ -108,9 +104,9 @@ export const Sticky: Story = {
       </div>
     </div>
   ),
-}
+} 
 
-export const Sizes: Story = {
+export const Sizes = {
   render: () => (
     <div className="space-y-4">
       <Header size="sm" variant="filled">
@@ -127,4 +123,4 @@ export const Sizes: Story = {
       </Header>
     </div>
   ),
-}
+} 
