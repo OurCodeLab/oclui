@@ -42,3 +42,38 @@ export const Disabled: Story = {
     disabled: true,
   },
 }
+
+export const Searchable: Story = {
+  args: {
+    options: [
+      { value: 'apple', label: 'Apple' },
+      { value: 'banana', label: 'Banana' },
+      { value: 'cherry', label: 'Cherry' },
+      { value: 'date', label: 'Date' },
+      { value: 'elderberry', label: 'Elderberry' },
+      { value: 'fig', label: 'Fig' },
+      { value: 'grape', label: 'Grape' },
+      { value: 'honeydew', label: 'Honeydew' },
+    ],
+    placeholder: 'Search fruits...',
+    searchable: true,
+  },
+}
+
+export const ControlledSearchable: Story = {
+  render: () => {
+    const [value, setValue] = React.useState('')
+    return (
+      <div className="space-y-4">
+        <Select placeholder="Pick a fruit" options={[
+          { value: 'apple', label: 'Apple' },
+          { value: 'banana', label: 'Banana' },
+          { value: 'cherry', label: 'Cherry' },
+          { value: 'date', label: 'Date' },
+          { value: 'elderberry', label: 'Elderberry' },
+        ]} searchable value={value} onChange={(e) => setValue(e.target.value)} />
+        <div className="text-sm text-muted-foreground">Selected: {value || 'none'}</div>
+      </div>
+    )
+  },
+}

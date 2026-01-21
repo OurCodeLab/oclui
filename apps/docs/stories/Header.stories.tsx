@@ -44,21 +44,11 @@ export const WithBreadcrumb: Story = {
   render: () => (
     <Header>
       <Header.Breadcrumb>
-        <Breadcrumb>
-          <BreadcrumbList>
-            <BreadcrumbItem>
-              <BreadcrumbLink href="#">Home</BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbLink href="#">Products</BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbLink>Edit</BreadcrumbLink>
-            </BreadcrumbItem>
-          </BreadcrumbList>
-        </Breadcrumb>
+        <Breadcrumb items={[
+          { label: 'Home', href: '#' },
+          { label: 'Products', href: '#' },
+          { label: 'Edit', current: true },
+        ]} />
       </Header.Breadcrumb>
       <Header.Title as="h2">Edit Product</Header.Title>
       <Header.Description>

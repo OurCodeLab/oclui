@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { BottomNavbar } from '@oclui/react'
+import { BottomNavbar, SignalIcon, BatteryIcon, BoxIcon } from '@oclui/react'
 
 const meta: Meta<typeof BottomNavbar> = {
   title: 'Navigation/BottomNavbar',
@@ -70,9 +70,9 @@ const PhoneContainer = ({ children }: { children: React.ReactNode }) => (
     <div className="h-11 bg-background flex items-center justify-between px-6 text-sm">
       <span>9:41</span>
       <div className="flex items-center gap-1">
-        <span>📶</span>
-        <span>📡</span>
-        <span>🔋</span>
+        <SignalIcon className="w-4 h-4" />
+        <SignalIcon className="w-4 h-4" />
+        <BatteryIcon className="w-4 h-4" />
       </div>
     </div>
     {/* Content */}
@@ -244,7 +244,7 @@ export const EcommerceApp: Story = {
           <div className="grid grid-cols-2 gap-3">
             {Array.from({ length: 4 }).map((_, i) => (
               <div key={i} className="bg-muted rounded-lg aspect-square flex items-center justify-center">
-                <span className="text-4xl">👕</span>
+                <BoxIcon className="w-8 h-8" />
               </div>
             ))}
           </div>

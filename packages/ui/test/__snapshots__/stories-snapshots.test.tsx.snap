@@ -1,0 +1,480 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button snapshot 1`] = `
+<div>
+  <button
+    class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2"
+  >
+    Test
+  </button>
+</div>
+`;
+
+exports[`Calendar snapshot 1`] = `
+<div>
+  <div
+    class="p-3 rounded-md bg-card border border-border"
+  >
+    <div
+      class="flex items-center justify-between mb-2"
+    >
+      <button
+        aria-label="Previous"
+        class="p-1 rounded hover:bg-muted"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <polyline
+            points="15 18 9 12 15 6"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center gap-2"
+      >
+        <button
+          class="text-sm font-medium"
+        >
+          January 2026
+        </button>
+      </div>
+      <button
+        aria-label="Next"
+        class="p-1 rounded hover:bg-muted"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <polyline
+            points="9 6 15 12 9 18"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      class="grid grid-cols-7 gap-1 text-xs text-muted-foreground mb-2"
+    >
+      <div>
+        Sun
+      </div>
+      <div>
+        Mon
+      </div>
+      <div>
+        Tue
+      </div>
+      <div>
+        Wed
+      </div>
+      <div>
+        Thu
+      </div>
+      <div>
+        Fri
+      </div>
+      <div>
+        Sat
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-7 gap-1"
+    >
+      <div
+        aria-disabled="true"
+        class="h-8 flex items-center justify-center rounded"
+        tabindex="-1"
+      />
+      <div
+        aria-disabled="true"
+        class="h-8 flex items-center justify-center rounded"
+        tabindex="-1"
+      />
+      <div
+        aria-disabled="true"
+        class="h-8 flex items-center justify-center rounded"
+        tabindex="-1"
+      />
+      <div
+        aria-disabled="true"
+        class="h-8 flex items-center justify-center rounded"
+        tabindex="-1"
+      />
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        1
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        2
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        3
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        4
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        5
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        6
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        7
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        8
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        9
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        10
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        11
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        12
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        13
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        14
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        15
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        16
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        17
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        18
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        19
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        20
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        21
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        22
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        23
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        24
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        25
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        26
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        27
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        28
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        29
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        30
+      </div>
+      <div
+        aria-disabled="false"
+        class="h-8 flex items-center justify-center rounded hover:bg-muted cursor-pointer"
+        role="button"
+        tabindex="0"
+      >
+        31
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DatePicker range side-by-side snapshot 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="cursor-pointer"
+    >
+      <div
+        class="inline-flex items-center border border-input rounded-md px-3 py-2 bg-background cursor-pointer"
+      >
+        <span
+          class="text-sm text-foreground"
+        >
+          Select date
+        </span>
+        <svg
+          class="w-4 h-4 ml-2 text-muted-foreground"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect
+            height="18"
+            rx="2"
+            width="18"
+            x="3"
+            y="4"
+          />
+          <path
+            d="M16 2v4M8 2v4M3 10h18"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DatePicker snapshot 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="cursor-pointer"
+    >
+      <div
+        class="inline-flex items-center border border-input rounded-md px-3 py-2 bg-background cursor-pointer"
+      >
+        <span
+          class="text-sm text-foreground"
+        >
+          Select date
+        </span>
+        <svg
+          class="w-4 h-4 ml-2 text-muted-foreground"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect
+            height="18"
+            rx="2"
+            width="18"
+            x="3"
+            y="4"
+          />
+          <path
+            d="M16 2v4M8 2v4M3 10h18"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TimePicker snapshot 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="cursor-pointer"
+    >
+      <div
+        class="inline-flex items-center border border-input rounded px-3 py-2 bg-background"
+      >
+        <span
+          class="text-sm"
+        >
+          Select time
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;

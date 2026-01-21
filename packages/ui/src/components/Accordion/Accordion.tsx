@@ -5,6 +5,7 @@ interface AccordionContextValue {
   expandedItems: string[]
   toggleItem: (value: string) => void
   type: 'single' | 'multiple'
+  dividers: boolean
 }
 
 const AccordionContext = createContext<AccordionContextValue | undefined>(undefined)
@@ -34,6 +35,11 @@ export interface AccordionProps {
    * Callback when expansion changes
    */
   onValueChange?: (value: string | string[]) => void
+  /**
+   * Whether to show dividers (underlines) between items
+   * @default true
+   */
+  dividers?: boolean
   /**
    * Children
    */
@@ -66,6 +72,7 @@ function Accordion({
   value: controlledValue,
   defaultValue,
   onValueChange,
+  dividers = true,
   children,
   className,
 }: AccordionProps) {
@@ -104,7 +111,7 @@ function Accordion({
   }
 
   return (
-    <AccordionContext.Provider value={{ expandedItems, toggleItem, type }}>
+    <AccordionContext.Provider value={{ expandedItems, toggleItem, type, dividers }}>
       <div className={cn('w-full', className)}>{children}</div>
     </AccordionContext.Provider>
   )
@@ -133,12 +140,12 @@ export interface AccordionItemProps extends React.HTMLAttributes<HTMLDivElement>
 }
 
 function AccordionItem({ value, className, children, ...props }: AccordionItemProps) {
-  const { expandedItems } = useAccordionContext()
+  const { expandedItems, dividers } = useAccordionContext()
   const isExpanded = expandedItems.includes(value)
 
   return (
     <AccordionItemContext.Provider value={{ value, isExpanded }}>
-      <div className={cn('border-b', className)} {...props}>
+      <div className={cn(dividers ? 'border-b' : '', className)} {...props}>
         {children}
       </div>
     </AccordionItemContext.Provider>

@@ -1,5 +1,7 @@
 // Components
-export * from './components'
+// Use `publish.ts` (generated) for publish-filtered exports
+// `prepare-publish` will overwrite `src/components/publish.ts` before building
+export * from './components/publish'
 
 // Providers
 export * from './providers'

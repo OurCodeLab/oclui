@@ -1,6 +1,6 @@
 {
-  "name": "@oclui/react",
-  "version": "0.1.0",
+  "name": "@ourcodelab/oclui",
+  "version": "0.1.1",
   "description": "A beautiful React component library with Tailwind CSS theming",
   "license": "MIT",
   "author": "OCLUI",
@@ -57,13 +57,16 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsup && pnpm build:css",
+    "prepare-publish": "node scripts/generate-publish-entries.cjs",
+    "build": "pnpm run prepare-publish && tsup && pnpm build:css",
     "build:css": "node scripts/build-css.js",
     "dev": "tsup --watch",
     "lint": "eslint src/",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "generate-publish-config": "node scripts/generate-publish-config.cjs",
+    "validate-publish": "node scripts/validate-publish.cjs"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",

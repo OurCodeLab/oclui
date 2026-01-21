@@ -80,3 +80,12 @@ export const Disabled: Story = {
     disabled: true,
   },
 }
+
+export const NoFocusRing: Story = {
+  render: () => (
+    <div className="space-y-2 max-w-sm">
+      <Input placeholder="No focus ring" disableFocusRing />
+      <p className="text-sm text-muted-foreground">Tab to the input to confirm focus ring is disabled.</p>
+    </div>
+  ),
+}

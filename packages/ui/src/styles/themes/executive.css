@@ -1,0 +1,50 @@
+/*
+ * OCLUI "Executive" Theme (Soft Corporate)
+ * Softer corporate palette for professional, calm UIs.
+ */
+
+:root.theme-executive,
+.theme-executive {
+  --background: 210 18% 98%;
+  --foreground: 216 12% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 216 12% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 216 12% 16%;
+  --primary: 210 50% 92%;
+  --primary-foreground: 216 12% 16%;
+  --secondary: 210 30% 94%;
+  --secondary-foreground: 216 12% 16%;
+  --muted: 210 30% 94%;
+  --muted-foreground: 216 12% 46%;
+  --accent: 200 30% 95%;
+  --accent-foreground: 216 12% 16%;
+  --destructive: 0 60% 85%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 142 70% 80%;
+  --success-foreground: 0 0% 100%;
+  --warning: 40 90% 85%;
+  --warning-foreground: 0 0% 0%;
+  --info: 195 85% 80%;
+  --info-foreground: 0 0% 100%;
+  --border: 214 30% 92%;
+  --input: 214 30% 92%;
+  --ring: 210 50% 80%;
+  --radius: 0.5rem;
+}
+
+.theme-executive.dark,
+.theme-executive .dark,
+.theme-executive.dark {
+  --background: 220 12% 8%;
+  --foreground: 210 40% 95%;
+  --card: 220 12% 12%;
+  --card-foreground: 210 40% 95%;
+  --primary: 210 50% 70%;
+  --primary-foreground: 210 40% 95%;
+  --muted: 217 33% 17%;
+  --muted-foreground: 215 20% 65%;
+  --border: 217 33% 20%;
+  --input: 217 33% 20%;
+  --ring: 210 50% 90%;
+}

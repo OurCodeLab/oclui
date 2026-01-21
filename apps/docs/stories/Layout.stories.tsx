@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Meta, StoryObj } from '@storybook/react'
-import { Layout } from '@oclui/react'
+import { Layout, ChartBarIcon, UsersIcon, BoxIcon, ChartLineIcon, SettingsIcon } from '@oclui/react'
 
 const meta: Meta<typeof Layout> = {
   title: 'Layout/Layout',
@@ -91,19 +91,19 @@ export const AdminDashboard: Story = {
         <Layout.Sidebar width="sm">
           <nav className="p-4 space-y-1">
             <a href="#" className="flex items-center gap-2 px-3 py-2 rounded-md bg-primary/10 text-primary">
-              📊 Dashboard
+              <span className="flex items-center gap-2"><ChartBarIcon className="w-4 h-4" />Dashboard</span>
             </a>
             <a href="#" className="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-muted">
-              👥 Users
+              <span className="flex items-center gap-2"><UsersIcon className="w-4 h-4" />Users</span>
             </a>
             <a href="#" className="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-muted">
-              📦 Products
+              <span className="flex items-center gap-2"><BoxIcon className="w-4 h-4" />Products</span>
             </a>
             <a href="#" className="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-muted">
-              📈 Analytics
+              <span className="flex items-center gap-2"><ChartLineIcon className="w-4 h-4" />Analytics</span>
             </a>
             <a href="#" className="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-muted">
-              ⚙️ Settings
+              <span className="flex items-center gap-2"><SettingsIcon className="w-4 h-4" />Settings</span>
             </a>
           </nav>
         </Layout.Sidebar>
@@ -140,10 +140,10 @@ export const CollapsedSidebar: Story = {
       <Layout.Container>
         <Layout.Sidebar collapsed>
           <div className="p-2 space-y-2">
-            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center">📊</div>
-            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center">👥</div>
-            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center">📦</div>
-            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center">⚙️</div>
+            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center"><ChartBarIcon className="w-5 h-5" /></div>
+            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center"><UsersIcon className="w-5 h-5" /></div>
+            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center"><BoxIcon className="w-5 h-5" /></div>
+            <div className="w-10 h-10 rounded-md bg-muted flex items-center justify-center"><SettingsIcon className="w-5 h-5" /></div>
           </div>
         </Layout.Sidebar>
         <Layout.Main>

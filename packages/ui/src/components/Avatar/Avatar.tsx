@@ -112,6 +112,11 @@ export interface AvatarGroupProps extends React.HTMLAttributes<HTMLDivElement> {
    * Avatar size for all children
    */
   size?: VariantProps<typeof avatarVariants>['size']
+  /**
+   * Whether avatars overlap when displayed. Set to false to show them side-by-side.
+   * @default true
+   */
+  overlap?: boolean
   children: React.ReactNode
 }
 
@@ -128,13 +133,13 @@ export interface AvatarGroupProps extends React.HTMLAttributes<HTMLDivElement> {
  * </AvatarGroup>
  * ```
  */
-function AvatarGroup({ className, max = 5, size = 'default', children, ...props }: AvatarGroupProps) {
+function AvatarGroup({ className, max = 5, size = 'default', overlap = true, children, ...props }: AvatarGroupProps) {
   const childArray = Array.isArray(children) ? children : [children]
   const visibleAvatars = childArray.slice(0, max)
   const remainingCount = childArray.length - max
 
   return (
-    <div className={cn('flex -space-x-2', className)} {...props}>
+    <div className={cn('flex', overlap ? '-space-x-2' : 'space-x-2', className)} {...props}>
       {visibleAvatars}
       {remainingCount > 0 && (
         <span

@@ -35,6 +35,10 @@ export interface InputProps
    * Icon to show at the end of the input
    */
   endIcon?: React.ReactNode
+  /**
+   * Disable focus ring styles
+   */
+  disableFocusRing?: boolean
 }
 
 /**
@@ -62,6 +66,7 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
               inputVariants({ variant, inputSize }),
               startIcon && 'pl-10',
               endIcon && 'pr-10',
+              props.disableFocusRing ? 'focus-visible:ring-0 focus-visible:outline-none focus-visible:ring-offset-0' : '',
               className
             )}
             ref={ref}
@@ -79,7 +84,10 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
     return (
       <input
         type={type}
-        className={cn(inputVariants({ variant, inputSize, className }))}
+        className={cn(
+          inputVariants({ variant, inputSize, className }),
+          props.disableFocusRing ? 'focus-visible:ring-0 focus-visible:outline-none focus-visible:ring-offset-0' : ''
+        )}
         ref={ref}
         {...props}
       />

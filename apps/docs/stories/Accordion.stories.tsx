@@ -60,3 +60,28 @@ export const Multiple: Story = {
     </Accordion>
   ),
 }
+
+export const NoDividers: Story = {
+  render: () => (
+    <Accordion type="multiple" className="w-full max-w-md" dividers={false}>
+      <AccordionItem value="item-1">
+        <AccordionTrigger>Section 1</AccordionTrigger>
+        <AccordionContent>
+          This Accordion has no dividers (no underline) between items.
+        </AccordionContent>
+      </AccordionItem>
+      <AccordionItem value="item-2">
+        <AccordionTrigger>Section 2</AccordionTrigger>
+        <AccordionContent>
+          Content for section 2.
+        </AccordionContent>
+      </AccordionItem>
+      <AccordionItem value="item-3">
+        <AccordionTrigger>Section 3</AccordionTrigger>
+        <AccordionContent>
+          Content for section 3.
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>
+  ),
+}

@@ -1,6 +1,5 @@
 import React from 'react'
 import type { Preview } from '@storybook/react'
-import { withThemeByClassName } from '@storybook/addon-themes'
 import '../styles/globals.css'
 
 const preview: Preview = {
@@ -16,19 +15,50 @@ const preview: Preview = {
       disable: true,
     },
   },
-  decorators: [
-    withThemeByClassName({
-      themes: {
-        light: '',
-        dark: 'dark',
+  globalTypes: {
+    theme: {
+      name: 'Theme',
+      description: 'Select the theme',
+      defaultValue: 'classic',
+      toolbar: {
+        icon: 'paintbrush',
+        items: [
+          { value: 'classic', title: 'Classic' },
+          { value: 'serenity', title: 'Serenity (Pastel)' },
+          { value: 'vibrance', title: 'Vibrance (Loud)' },
+          { value: 'minimalist', title: 'Minimalist' },
+          { value: 'executive', title: 'Executive (Soft Corporate)' },
+        ],
+        dynamicTitle: true,
       },
-      defaultTheme: 'light',
-    }),
-    (Story) => (
-      <div className="p-4">
-        <Story />
-      </div>
-    ),
+    },
+    mode: {
+      name: 'Mode',
+      description: 'Light or dark mode',
+      defaultValue: 'light',
+      toolbar: {
+        icon: 'sun',
+        items: [
+          { value: 'light', title: 'Light', icon: 'sun' },
+          { value: 'dark', title: 'Dark', icon: 'moon' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+  },
+  decorators: [
+    (Story, context) => {
+      const theme = context.globals.theme || 'default'
+      const mode = context.globals.mode || 'light'
+      
+      return (
+        <div 
+          className={`theme-${theme} ${mode === 'dark' ? 'dark' : ''} bg-background text-foreground min-h-[100px] p-4 transition-colors`}
+        >
+          <Story />
+        </div>
+      )
+    },
   ],
 }
 

@@ -60,3 +60,13 @@ export const Group: Story = {
     </AvatarGroup>
   ),
 }
+
+export const GroupSideBySide: Story = {
+  render: () => (
+    <AvatarGroup overlap={false}>
+      <Avatar src="https://i.pravatar.cc/150?img=1" alt="User 1" />
+      <Avatar src="https://i.pravatar.cc/150?img=2" alt="User 2" />
+      <Avatar src="https://i.pravatar.cc/150?img=3" alt="User 3" />
+    </AvatarGroup>
+  ),
+}
