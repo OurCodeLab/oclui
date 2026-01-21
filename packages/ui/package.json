@@ -3,11 +3,11 @@
   "version": "0.1.1",
   "description": "A beautiful React component library with Tailwind CSS theming",
   "license": "MIT",
-  "author": "OCLUI",
-  "homepage": "https://github.com/oclui/oclui",
+  "author": "OurCodeLab",
+  "homepage": "https://github.com/ourcodelab/oclui",
   "repository": {
     "type": "git",
-    "url": "https://github.com/oclui/oclui"
+    "url": "https://github.com/ourcodelab/oclui"
   },
   "keywords": [
     "react",

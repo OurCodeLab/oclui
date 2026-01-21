@@ -1,15 +1,17 @@
-# @oclui/react
+# @ourcodelab/oclui
 
-A beautiful React component library with Tailwind CSS theming, supporting multiple themes with light and dark mode.
+A beautiful React component library from **OurCodeLab** with Tailwind CSS theming, supporting multiple themes with light and dark mode.
+
+**Contact:** developers@ourcodelab.com | https://www.ourcodelab.com
 
 ## Installation
 
 ```bash
-npm install @oclui/react
+npm install @ourcodelab/oclui
 # or
-pnpm add @oclui/react
+pnpm add @ourcodelab/oclui
 # or
-yarn add @oclui/react
+yarn add @ourcodelab/oclui
 ```
 
 ## Quick Start
@@ -19,7 +21,7 @@ yarn add @oclui/react
 In your app's entry point (e.g., `main.tsx` or `App.tsx`), import the base styles:
 
 ```tsx
-import '@oclui/react/styles.css'
+import '@ourcodelab/oclui/styles.css'
 ```
 
 ### 2. Choose a theme (optional)
@@ -31,10 +33,10 @@ Import a theme CSS file to apply a specific theme:
 // No additional import needed
 
 // Or use the corporate theme
-import '@oclui/react/themes/corporate.css'
+import '@ourcodelab/oclui/themes/corporate.css'
 
 // Or use the minimal theme
-import '@oclui/react/themes/minimal.css'
+import '@ourcodelab/oclui/themes/minimal.css'
 ```
 
 ### 3. Set up the ThemeProvider
@@ -42,7 +44,7 @@ import '@oclui/react/themes/minimal.css'
 Wrap your app with the `ThemeProvider` to enable theme switching and dark mode:
 
 ```tsx
-import { ThemeProvider } from '@oclui/react'
+import { ThemeProvider } from '@ourcodelab/oclui'
 
 function App() {
   return (
@@ -198,3 +200,11 @@ OCLUI is written in TypeScript and includes full type definitions. All component
 ## License
 
 MIT
+
+## Credits
+OCLUI is developed and maintained by the OurCodeLab. OCLUI is used in various projects in OurCodeLab and is actively maintained by the company. 
+
+## Support
+For support, please contact
+[support@ourcodelab.com](mailto:support@ourcodelab.com)
+[https://www.ourcodelab.com](https://www.ourcodelab.com)
