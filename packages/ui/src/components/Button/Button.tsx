@@ -16,6 +16,8 @@ const buttonVariants = cva(
         success: 'bg-success text-success-foreground hover:bg-success/90',
         warning: 'bg-warning text-warning-foreground hover:bg-warning/90',
         info: 'bg-info text-info-foreground hover:bg-info/90',
+        glass: 'bg-white/10 backdrop-blur-md border border-white/20 text-foreground hover:bg-white/15 dark:bg-black/20 dark:hover:bg-black/30',
+        adminUser: 'bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 hover:from-blue-700 hover:via-indigo-700 hover:to-violet-700 text-white shadow-lg shadow-blue-500/30 border border-blue-400/30',
       },
       size: {
         default: 'h-10 px-4 py-2',

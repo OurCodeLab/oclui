@@ -47,7 +47,17 @@ async function main() {
 
     // Build theme files
     const themesDir = join(srcDir, 'themes')
-    const themes = ['default', 'corporate', 'minimal']
+    const themes = [
+      'default', 
+      'corporate', 
+      'minimal',
+      'classic',
+      'executive',
+      'minimalist',
+      'serenity',
+      'vibrance',
+      'omnireserve'
+    ]
     
     for (const theme of themes) {
       const inputFile = join(themesDir, `${theme}.css`)

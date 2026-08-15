@@ -28,6 +28,14 @@ export interface InputProps
   extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'size'>,
     VariantProps<typeof inputVariants> {
   /**
+   * Label text to display above the input
+   */
+  label?: string
+  /**
+   * Helper text or error message to display below input
+   */
+  helperText?: string
+  /**
    * Icon to show at the start of the input
    */
   startIcon?: React.ReactNode
@@ -36,61 +44,121 @@ export interface InputProps
    */
   endIcon?: React.ReactNode
   /**
+   * Whether the trailing icon is clickable
+   */
+  onEndIconClick?: () => void
+  /**
+   * Whether the leading icon is clickable
+   */
+  onStartIconClick?: () => void
+  /**
    * Disable focus ring styles
    */
   disableFocusRing?: boolean
+  /**
+   * Container className
+   */
+  containerClassName?: string
 }
 
 /**
- * Input component for text entry.
+ * Input component for text entry with optional label and helper text.
  * 
  * @example
  * ```tsx
- * <Input placeholder="Enter your email" />
- * <Input variant="error" inputSize="lg" />
+ * <Input 
+ *   label="Email" 
+ *   placeholder="Enter your email"
+ *   helperText="We'll never share your email"
+ * />
+ * <Input variant="error" helperText="This field is required" />
  * ```
  */
 const Input = forwardRef<HTMLInputElement, InputProps>(
-  ({ className, variant, inputSize, type = 'text', startIcon, endIcon, ...props }, ref) => {
-    if (startIcon || endIcon) {
-      return (
-        <div className="relative">
-          {startIcon && (
-            <div className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground">
-              {startIcon}
-            </div>
-          )}
-          <input
-            type={type}
+  ({ 
+    className, 
+    variant, 
+    inputSize, 
+    type = 'text', 
+    label,
+    helperText,
+    startIcon, 
+    endIcon,
+    onStartIconClick,
+    onEndIconClick,
+    required,
+    disabled,
+    containerClassName,
+    ...props 
+  }, ref) => {
+    const input = (
+      <div className="relative">
+        {startIcon && (
+          <button
+            type="button"
+            onClick={onStartIconClick}
+            disabled={disabled || !onStartIconClick}
             className={cn(
-              inputVariants({ variant, inputSize }),
-              startIcon && 'pl-10',
-              endIcon && 'pr-10',
-              props.disableFocusRing ? 'focus-visible:ring-0 focus-visible:outline-none focus-visible:ring-offset-0' : '',
-              className
+              "absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground",
+              onStartIconClick && !disabled && "cursor-pointer hover:text-foreground",
+              !onStartIconClick && "pointer-events-none"
             )}
-            ref={ref}
-            {...props}
-          />
-          {endIcon && (
-            <div className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground">
-              {endIcon}
-            </div>
+          >
+            {startIcon}
+          </button>
+        )}
+        <input
+          type={type}
+          className={cn(
+            inputVariants({ variant, inputSize }),
+            startIcon && 'pl-10',
+            endIcon && 'pr-10',
+            props.disableFocusRing ? 'focus-visible:ring-0 focus-visible:outline-none focus-visible:ring-offset-0' : '',
+            className
           )}
-        </div>
-      )
+          ref={ref}
+          disabled={disabled}
+          required={required}
+          {...props}
+        />
+        {endIcon && (
+          <button
+            type="button"
+            onClick={onEndIconClick}
+            disabled={disabled || !onEndIconClick}
+            className={cn(
+              "absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground",
+              onEndIconClick && !disabled && "cursor-pointer hover:text-foreground",
+              !onEndIconClick && "pointer-events-none"
+            )}
+          >
+            {endIcon}
+          </button>
+        )}
+      </div>
+    )
+
+    if (!label && !helperText) {
+      return input
     }
 
     return (
-      <input
-        type={type}
-        className={cn(
-          inputVariants({ variant, inputSize, className }),
-          props.disableFocusRing ? 'focus-visible:ring-0 focus-visible:outline-none focus-visible:ring-offset-0' : ''
+      <div className={cn("w-full space-y-1.5", containerClassName)}>
+        {label && (
+          <label className="block text-sm font-medium text-foreground">
+            {label} {required && <span className="text-destructive">*</span>}
+          </label>
         )}
-        ref={ref}
-        {...props}
-      />
+        {input}
+        {helperText && (
+          <p className={cn(
+            "text-xs",
+            variant === 'error' ? 'text-destructive' : 'text-muted-foreground'
+          )}>
+            {helperText}
+          </p>
+        )}
+      </div>
     )
   }
 )

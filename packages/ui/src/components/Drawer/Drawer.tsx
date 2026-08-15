@@ -43,6 +43,10 @@ export interface DrawerProps {
    */
   showCloseButton?: boolean
   /**
+   * Use glassmorphic styling (translucent with backdrop blur)
+   */
+  glass?: boolean
+  /**
    * Additional class name
    */
   className?: string
@@ -122,6 +126,7 @@ function Drawer({
   size = 'default',
   closeOnOutsideClick = true,
   showCloseButton = true,
+  glass = false,
   className,
 }: DrawerProps) {
   const overlayRef = useRef<HTMLDivElement>(null)
@@ -169,7 +174,10 @@ function Drawer({
     >
       <div
         className={cn(
-          'fixed bg-background shadow-lg flex flex-col',
+          'fixed shadow-lg flex flex-col',
+          glass
+            ? 'bg-white/10 backdrop-blur-md border border-white/20 text-foreground dark:bg-black/20 dark:border-white/10'
+            : 'bg-background',
           positionClasses[side],
           isHorizontal ? sizeClasses[side][size] : 'w-full',
           !isHorizontal ? sizeClasses[side][size] : 'h-full',

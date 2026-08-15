@@ -6,6 +6,10 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
    * Whether to add a hover effect
    */
   hoverable?: boolean
+  /**
+   * Use glassmorphic styling (translucent with backdrop blur)
+   */
+  glass?: boolean
 }
 
 /**
@@ -21,14 +25,19 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
  *   <CardContent>Content here</CardContent>
  *   <CardFooter>Footer content</CardFooter>
  * </Card>
+ * 
+ * <Card glass>Glassmorphic card</Card>
  * ```
  */
 const Card = forwardRef<HTMLDivElement, CardProps>(
-  ({ className, hoverable, ...props }, ref) => (
+  ({ className, hoverable, glass, ...props }, ref) => (
     <div
       ref={ref}
       className={cn(
-        'rounded-lg border bg-card text-card-foreground shadow-sm',
+        'rounded-lg border shadow-sm',
+        glass 
+          ? 'bg-white/10 backdrop-blur-md border-white/20 text-foreground dark:bg-black/20 dark:border-white/10'
+          : 'bg-card text-card-foreground',
         hoverable && 'transition-shadow hover:shadow-md',
         className
       )}

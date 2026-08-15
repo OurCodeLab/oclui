@@ -43,6 +43,10 @@ export interface ModalProps {
    */
   showCloseButton?: boolean
   /**
+   * Use glassmorphic styling (translucent with backdrop blur)
+   */
+  glass?: boolean
+  /**
    * Additional class name for the modal content
    */
   className?: string
@@ -93,6 +97,7 @@ const Modal = forwardRef<HTMLDivElement, ModalProps>(
       closeOnOutsideClick = true,
       closeOnEscape = true,
       showCloseButton = true,
+      glass = false,
       className,
     },
     ref
@@ -149,7 +154,10 @@ const Modal = forwardRef<HTMLDivElement, ModalProps>(
         <div
           ref={ref}
           className={cn(
-            'relative w-full rounded-lg bg-background shadow-lg animate-fade-in',
+            'relative w-full rounded-lg shadow-lg animate-fade-in',
+            glass
+              ? 'bg-white/10 backdrop-blur-md border border-white/20 text-foreground dark:bg-black/20 dark:border-white/10'
+              : 'bg-background',
             sizeClasses[size],
             className
           )}

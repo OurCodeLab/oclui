@@ -41,6 +41,7 @@
     "./themes/default.css": "./dist/themes/default.css",
     "./themes/corporate.css": "./dist/themes/corporate.css",
     "./themes/minimal.css": "./dist/themes/minimal.css",
+    "./themes/omnireserve.css": "./dist/themes/omnireserve.css",
     "./tailwind.preset": {
       "import": {
         "types": "./dist/tailwind.preset.d.ts",

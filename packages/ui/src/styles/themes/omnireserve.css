@@ -1,0 +1,322 @@
+/*
+ * OCLUI OmniReserve Theme
+ * 
+ * A modern glassmorphic theme with translucent backgrounds and backdrop blur effects.
+ * Features 10 color scheme variants and full dark/light mode support.
+ * Designed for the OmniReserve platform and can be customized via data-color-scheme attribute.
+ * 
+ * Usage:
+ * import '@oclui/react/themes/omnireserve.css'
+ * 
+ * Color Schemes:
+ * - indigo (default), emerald, rose, amber, slate, teal, violet, sky, fuchsia, copper
+ * Set via: <html data-color-scheme="emerald">
+ */
+
+:root.theme-omnireserve,
+.theme-omnireserve {
+  /* Light mode - Glassmorphic Indigo (default) */
+  --background: 240 20% 97%;
+  --foreground: 222 47% 11%;
+  
+  /* Glassmorphic surfaces with translucency */
+  --card: 0 0% 100% / 0.7;
+  --card-foreground: 222 47% 11%;
+  
+  --popover: 0 0% 100% / 0.8;
+  --popover-foreground: 222 47% 11%;
+  
+  /* Primary: Indigo by default */
+  --primary: 239 84% 67%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 220 17% 93%;
+  --secondary-foreground: 222 47% 11%;
+  
+  --muted: 220 17% 93%;
+  --muted-foreground: 215 16% 47%;
+  
+  --accent: 239 84% 95%;
+  --accent-foreground: 239 84% 45%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  
+  --success: 142 76% 36%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 45 93% 47%;
+  --warning-foreground: 26 83% 14%;
+  
+  --info: 199 95% 54%;
+  --info-foreground: 0 0% 100%;
+  
+  --border: 220 13% 91% / 0.3;
+  --input: 220 13% 91%;
+  --ring: 239 84% 67%;
+  
+  --radius: 0.75rem;
+  
+  /* Glassmorphic effect properties */
+  --glass-bg: 255 255 255 / 0.1;
+  --glass-border: 255 255 255 / 0.2;
+  --glass-blur: 12px;
+}
+
+.dark.theme-omnireserve,
+.theme-omnireserve .dark,
+.theme-omnireserve.dark {
+  /* Dark mode - Deep slate with glassmorphic indigo accents */
+  --background: 222 47% 8%;
+  --foreground: 210 40% 98%;
+  
+  /* Glassmorphic surfaces in dark mode */
+  --card: 222 47% 11% / 0.7;
+  --card-foreground: 210 40% 98%;
+  
+  --popover: 222 47% 13% / 0.8;
+  --popover-foreground: 210 40% 98%;
+  
+  /* Primary: Indigo for dark mode */
+  --primary: 239 84% 67%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 217 33% 17%;
+  --secondary-foreground: 210 40% 98%;
+  
+  --muted: 217 33% 17%;
+  --muted-foreground: 215 20% 65%;
+  
+  --accent: 239 84% 25%;
+  --accent-foreground: 239 84% 75%;
+  
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 210 40% 98%;
+  
+  --success: 142 71% 45%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 45 93% 47%;
+  --warning-foreground: 26 83% 14%;
+  
+  --info: 199 95% 54%;
+  --info-foreground: 0 0% 100%;
+  
+  --border: 217 33% 20% / 0.3;
+  --input: 217 33% 20%;
+  --ring: 239 84% 67%;
+  
+  /* Dark mode glassmorphic properties */
+  --glass-bg: 0 0 0 / 0.2;
+  --glass-border: 255 255 255 / 0.1;
+  --glass-blur: 16px;
+}
+
+/* ==========================================
+   Color Scheme Variants
+   ========================================== */
+
+/* Emerald Scheme */
+:root.theme-omnireserve[data-color-scheme="emerald"],
+.theme-omnireserve[data-color-scheme="emerald"] {
+  --primary: 158 64% 52%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 158 64% 95%;
+  --accent-foreground: 158 64% 35%;
+  --ring: 158 64% 52%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="emerald"],
+.theme-omnireserve[data-color-scheme="emerald"].dark {
+  --primary: 160 84% 39%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 160 84% 20%;
+  --accent-foreground: 160 84% 70%;
+  --ring: 160 84% 39%;
+}
+
+/* Rose Scheme */
+:root.theme-omnireserve[data-color-scheme="rose"],
+.theme-omnireserve[data-color-scheme="rose"] {
+  --primary: 351 83% 57%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 351 83% 95%;
+  --accent-foreground: 351 83% 40%;
+  --ring: 351 83% 57%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="rose"],
+.theme-omnireserve[data-color-scheme="rose"].dark {
+  --primary: 351 95% 71%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 351 95% 25%;
+  --accent-foreground: 351 95% 75%;
+  --ring: 351 95% 71%;
+}
+
+/* Amber Scheme */
+:root.theme-omnireserve[data-color-scheme="amber"],
+.theme-omnireserve[data-color-scheme="amber"] {
+  --primary: 38 92% 50%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 38 92% 95%;
+  --accent-foreground: 38 92% 35%;
+  --ring: 38 92% 50%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="amber"],
+.theme-omnireserve[data-color-scheme="amber"].dark {
+  --primary: 43 96% 56%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 43 96% 20%;
+  --accent-foreground: 43 96% 75%;
+  --ring: 43 96% 56%;
+}
+
+/* Slate Scheme */
+:root.theme-omnireserve[data-color-scheme="slate"],
+.theme-omnireserve[data-color-scheme="slate"] {
+  --primary: 215 16% 47%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 215 16% 95%;
+  --accent-foreground: 215 16% 30%;
+  --ring: 215 16% 47%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="slate"],
+.theme-omnireserve[data-color-scheme="slate"].dark {
+  --primary: 215 20% 65%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 215 20% 20%;
+  --accent-foreground: 215 20% 75%;
+  --ring: 215 20% 65%;
+}
+
+/* Teal Scheme */
+:root.theme-omnireserve[data-color-scheme="teal"],
+.theme-omnireserve[data-color-scheme="teal"] {
+  --primary: 173 80% 40%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 173 80% 95%;
+  --accent-foreground: 173 80% 25%;
+  --ring: 173 80% 40%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="teal"],
+.theme-omnireserve[data-color-scheme="teal"].dark {
+  --primary: 175 84% 48%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 175 84% 20%;
+  --accent-foreground: 175 84% 70%;
+  --ring: 175 84% 48%;
+}
+
+/* Violet Scheme */
+:root.theme-omnireserve[data-color-scheme="violet"],
+.theme-omnireserve[data-color-scheme="violet"] {
+  --primary: 263 70% 50%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 263 70% 95%;
+  --accent-foreground: 263 70% 35%;
+  --ring: 263 70% 50%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="violet"],
+.theme-omnireserve[data-color-scheme="violet"].dark {
+  --primary: 265 89% 78%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 265 89% 25%;
+  --accent-foreground: 265 89% 80%;
+  --ring: 265 89% 78%;
+}
+
+/* Sky Scheme */
+:root.theme-omnireserve[data-color-scheme="sky"],
+.theme-omnireserve[data-color-scheme="sky"] {
+  --primary: 199 89% 48%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 199 89% 95%;
+  --accent-foreground: 199 89% 30%;
+  --ring: 199 89% 48%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="sky"],
+.theme-omnireserve[data-color-scheme="sky"].dark {
+  --primary: 200 98% 39%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 200 98% 20%;
+  --accent-foreground: 200 98% 70%;
+  --ring: 200 98% 39%;
+}
+
+/* Fuchsia Scheme */
+:root.theme-omnireserve[data-color-scheme="fuchsia"],
+.theme-omnireserve[data-color-scheme="fuchsia"] {
+  --primary: 292 84% 61%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 292 84% 95%;
+  --accent-foreground: 292 84% 40%;
+  --ring: 292 84% 61%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="fuchsia"],
+.theme-omnireserve[data-color-scheme="fuchsia"].dark {
+  --primary: 292 91% 73%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 292 91% 25%;
+  --accent-foreground: 292 91% 80%;
+  --ring: 292 91% 73%;
+}
+
+/* Copper Scheme */
+:root.theme-omnireserve[data-color-scheme="copper"],
+.theme-omnireserve[data-color-scheme="copper"] {
+  --primary: 17 88% 40%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 17 88% 95%;
+  --accent-foreground: 17 88% 25%;
+  --ring: 17 88% 40%;
+}
+
+.dark.theme-omnireserve[data-color-scheme="copper"],
+.theme-omnireserve[data-color-scheme="copper"].dark {
+  --primary: 19 87% 56%;
+  --primary-foreground: 0 0% 0%;
+  --accent: 19 87% 20%;
+  --accent-foreground: 19 87% 75%;
+  --ring: 19 87% 56%;
+}
+
+/* ==========================================
+   Glassmorphic Utility Classes
+   ========================================== */
+
+.theme-omnireserve .glass-card {
+  background: rgba(var(--glass-bg));
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid rgba(var(--glass-border));
+}
+
+.theme-omnireserve .glass-popover {
+  background: rgba(var(--glass-bg));
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid rgba(var(--glass-border));
+}
+
+.theme-omnireserve .glass-button {
+  background: rgba(var(--glass-bg));
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid rgba(var(--glass-border));
+}
+
+.theme-omnireserve .glass-button:hover {
+  background: rgba(255 255 255 / 0.15);
+}
+
+.dark.theme-omnireserve .glass-button:hover,
+.theme-omnireserve.dark .glass-button:hover {
+  background: rgba(0 0 0 / 0.3);
+}

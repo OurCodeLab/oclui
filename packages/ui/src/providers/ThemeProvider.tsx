@@ -107,7 +107,17 @@ export function ThemeProvider({
     const root = document.documentElement
 
     // Remove all theme classes
-    root.classList.remove('theme-default', 'theme-corporate', 'theme-minimal')
+    root.classList.remove(
+      'theme-default', 
+      'theme-corporate', 
+      'theme-minimal',
+      'theme-classic',
+      'theme-executive',
+      'theme-minimalist',
+      'theme-serenity',
+      'theme-vibrance',
+      'theme-omnireserve'
+    )
     
     // Add current theme class
     root.classList.add(`theme-${theme}`)
